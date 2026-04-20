@@ -18,6 +18,7 @@ import pandas as pd
 import numpy as np
 import plotly.express as px
 import plotly.graph_objects as go
+from io import StringIO
 from analysis_engine import AnalysisEngine
 
 # === Page Config ===
@@ -36,7 +37,7 @@ def load_data():
 
 @st.cache_resource
 def get_engine(df_json):
-    df = pd.read_json(df_json)
+    df = pd.read_json(StringIO(df_json))
     return AnalysisEngine(df)
 
 df = load_data()

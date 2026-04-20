@@ -35,6 +35,28 @@
 
 ---
 
+## Appendix: Tool Stack Comparison
+
+### Cursor + Claude Code (Coding Layer)
+Direct AI-in-editor experience. Claude reads/writes/runs code in your local project. Fast iteration, instant diffs, native git. Best for: heads-down coding sessions where you want tight feedback loops.
+
+**Tradeoffs vs Vellum flow:** No persistent memory (every session starts cold), no background work, no cross-tool integration (Gmail, Telegram, etc.), no product context accumulation. Pure coding tool.
+
+### OpenClaw (Open-Source Assistant Layer)
+Open-source personal AI assistant (361k GitHub stars). Persistent memory, skill ecosystem (ClawhHub), workflow engine (Lobster), cross-platform. Fills the same role as Vellum - the always-on context and orchestration layer.
+
+### The Full Stack (What the Maven Course Teaches)
+| Layer | Tools | Purpose |
+|-------|-------|---------|
+| Persistent AI partner | Vellum / OpenClaw | Memory, context, integrations, background work |
+| Code generation | Cursor / Claude Code | Fast local code iteration |
+| Workflow automation | n8n | API connections, triggers, scheduled jobs |
+| Rapid UI prototyping | Lovable / Dyad | Build interfaces without code |
+
+These are layers, not alternatives. The "power user PM" stack combines a persistent assistant (context + orchestration) with a coding tool (fast iteration) and optionally workflow automation for connecting services.
+
+---
+
 ## Maven Syllabus Coverage Map
 | Maven Module | Where It Shows Up |
 |---|---|
